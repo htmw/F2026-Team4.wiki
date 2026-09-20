@@ -76,22 +76,42 @@ User Interface
 
 ---
 
-# Languages and Tools
+<h1>Languages and Tools</h1>
 
-The project will use a combination of programming languages, frameworks, APIs, and development tools.
+<h3>Languages</h3>
 
-| Technology | Purpose |
-|---|---|
-| Python | Core application logic and optimization |
-| LLM / NLP | Understanding user travel preferences |
-| Optimization Algorithm | Creating feasible travel itineraries |
-| Travel / Maps APIs | Location and travel-time information |
-| GitHub | Version control and project collaboration |
-| GitHub Wiki | Project documentation |
-| Frontend Technologies | User interface |
-| Backend / API | Communication between system components |
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" title="TypeScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" title="CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" title="HTML"/>
+</p>
 
-The specific APIs, frameworks, and libraries may be updated as development progresses.
+- **Python** 
+- **TypeScript** 
+- **CSS** 
+- **Makefile** 
+- **HTML** 
+
+<h3>Tools and Frameworks</h3>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45" height="45" title="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" height="45" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="45" height="45" title="Vite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" title="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="45" height="45" title="npm"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" title="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+</p>
+
+- **FastAPI** – Backend API development
+- **React** – Frontend user interface
+- **Vite** – Frontend development and build tool
+- **Node.js / npm** – Frontend environment and package management
+- **uv** – Python dependency management
+- **Ollama** – Local LLM integration
+- **Git & GitHub** – Version control and team collaboration
 
 ---
 
