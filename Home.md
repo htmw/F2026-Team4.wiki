@@ -41,16 +41,23 @@ Optimization
 
 # Project Design
 
-The system will use a multi-component architecture where different parts of the application are responsible for different tasks.
+Our Personalized Multi-Agent Travel Recommender is designed to create
+personalized and executable travel itineraries based on the user's
+destination, interests, budget, pace, and other preferences.
 
-The user will enter travel information and preferences through the user interface. The LLM/NLP component will convert these preferences into structured data.
+The system consists of the following major components:
 
-Travel-related data such as attractions, locations, opening hours, costs, and travel times will then be collected and processed.
-
-The optimization component will use this information to create a feasible itinerary based on the user's constraints and preferences.
-
-The backend will connect the different components, while the frontend will display the generated itinerary and allow the user to request modifications.
-
+- **User Input:** The user provides destination and travel preferences.
+- **LLM/NLP:** Converts the user's natural-language preferences into
+  structured traveler information.
+- **Data Collection:** Collects information about attractions, opening
+  hours, costs, and locations.
+- **Recommendation Model:** Ranks places based on how well they match
+  the user's preferences.
+- **Optimizer:** Creates a feasible day-by-day itinerary while considering
+  travel time, opening hours, budget, and pace.
+- **Backend/API:** Connects the different components and manages trip data.
+- **Frontend:** Displays the itinerary and allows the user to make changes.
 ### Basic System Flow
 
 User Input  
