@@ -177,13 +177,10 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ## Presentations (Sprint Reviews)
 
-_(Each pre-recorded video goes on **both YouTube and GitHub**, and must be **≤ 20 min**. Add the
-slides as **PPT and PDF** on GitHub.)_
-
 ### Sprint 0
 - Deliverable 1 presentation video — YouTube: 🟡 _(due: Sprint 0)_
 - Deliverable 1 presentation video — GitHub (downloadable): 🟡
-- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- Slides: ([PowerPoint](Sprint0-Presentation.pptx)) · Slides: ([PDF](Sprint0-Presentation.pdf))
 
 ### Sprint 1
 - Deliverable 2 presentation video — YouTube: 🟡 _(due: Sprint 1)_ · GitHub: 🟡
@@ -214,7 +211,7 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 _(A recording of the planning event **before** the sprint's work — YouTube + downloadable.)_
 
-- **Sprint 1 planning** (recording): 🟡 _(due: end of Sprint 0)_
+- **Sprint 1 planning**: ([recording](Sprint1-planning.mp4))
 - **Sprint 2 planning** (recording): 🟡
 - **Sprint 3 planning** (recording): 🟡
 
