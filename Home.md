@@ -178,12 +178,12 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
-- Deliverable 1 presentation video — YouTube: 🟡 _(due: Sprint 0)_
-- Deliverable 1 presentation video — GitHub (downloadable): 🟡
+- Deliverable 1 presentation video — [YouTube](https://youtu.be/XsSy5EAeXis)
+- Deliverable 1 presentation video — [GitHub (downloadable)](Sprint0-presentation.mp4)
 - Slides: ([PowerPoint](Sprint0-Presentation.pptx)) · Slides: ([PDF](Sprint0-Presentation.pdf))
 
 ### Sprint 1
-- Deliverable 2 presentation video — YouTube: 🟡 _(due: Sprint 1)_ · GitHub: 🟡
+- Deliverable 2 presentation video - YouTube: 🟡 _(due: Sprint 1)_ · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
 - Prototype: 🟡 · Demo (YouTube + GitHub): 🟡
 - Sprint 1 source code: 🟡 _(link a tagged release of the repo)_
@@ -209,9 +209,9 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 ## Sprint Planning
 
-_(A recording of the planning event **before** the sprint's work — YouTube + downloadable.)_
+_(A recording of the planning event **before** the sprint's work - YouTube + downloadable.)_
 
-- **Sprint 1 planning**: ([recording](Sprint1-planning.mp4))
+- **Sprint 1 planning**: [Watch on Youtube](https://youtu.be/rKPDd_JMUxY) · [Download recording](Sprint1-planning.mp4)
 - **Sprint 2 planning** (recording): 🟡
 - **Sprint 3 planning** (recording): 🟡
 
@@ -219,7 +219,7 @@ _(A recording of the planning event **before** the sprint's work — YouTube + d
 
 _(A recording of the retro for each sprint — YouTube + downloadable.)_
 
-- **Sprint 0 retrospective**: 🟡 _(due: Sprint 0)_
+- **Sprint 0 retrospective**: [Watch on Youtube](https://youtu.be/W9WPLBnQMI0) · [Download recording](Sprint0-retrospective.mp4)
 - **Sprint 1 retrospective**: 🟡
 - **Sprint 2 retrospective**: 🟡
 - **Sprint 3 retrospective**: 🟡
