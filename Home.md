@@ -1,39 +1,96 @@
-# Personalized Multi-Agent Travel Recommender
+# Wanderwise
+> **Personalized Travel Recommender** · CS691 Capstone · Team F2026-Team4
 
-## Project Description
+**Wanderwise** turns a destination and a person's tastes into a **realistic, optimized day-by-day trip**:
+real opening hours, real travel times, real costs, that the traveler can reshape in plain
+language. The engine is a **recommendation model we train ourselves**, not an off-the-shelf
+chatbot.
 
-The Personalized Multi-Agent Travel Recommender is an intelligent travel planning system designed to create personalized and practical travel itineraries based on user preferences.
-
-Users provide information such as their destination, trip duration, interests, budget, and other preferences. The system then generates a day-by-day travel itinerary while considering real-world constraints such as attraction opening hours, travel time, location, and estimated costs.
-
-A key feature of our project is that the Large Language Model (LLM) does not directly create the final itinerary. Instead, the LLM converts the user's natural-language preferences into structured information, while an optimization algorithm determines the best feasible travel plan.
-
-Users will also be able to modify their itinerary using natural-language requests such as "make day 2 cheaper" or "add more outdoor activities."
+📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 0
 
 ---
 
+# Project Description
 
-# Team Members & Roles
+_(A description of **what the project is** (not a problem statement.)_
+
+Two people going to the same city should get two different trips. Our system builds a
+**personalized travel itinerary**: the traveler describes where they are going, how long,
+their interests (food, history, nightlife, nature…), budget, pace, and walking tolerance, and
+the system returns an hour-by-hour plan for each day that is actually executable. Nothing is
+closed when you arrive, the day is not one long unrealistic march across the city, and the
+cost stays within budget.
+
+Three parts do three different jobs:
+
+- A **trained machine-learning model** (learning-to-rank) scores and ranks candidate places
+  *for that specific traveler*. This is the heart of the project.
+- A **deterministic optimizer** packs the top-ranked places into a schedule that respects
+  opening hours, travel time, budget, and energy.
+- A **language model** turns the traveler's free text into structured preferences and writes
+  the human-readable "why we picked this" explanations.
+
+The traveler can then edit the plan conversationally ("less walking", "more nightlife",
+"what if it rains tomorrow?") and the system re-optimizes the affected part.
+
+---
+
+# Team Members
 
 <table>
 <tr>
-<td align="center">
-<img src="PHOTO-LINK-1" width="120"><br>
-<b>Member 1</b><br>
-Scrum Master
+<td align="center" width="175">
+<img src="https://github.com/user-attachments/assets/b9043c2a-6d41-4993-98c2-936127d721c7" width="110"><br>
+<b>Syed Ali Ghazi</b><br>
+Lead / Backend / LLM layer<br>
+<sub>Product Owner</sub><br>
+<sub><a href="https://github.com/alighazi288">@alighazi288</a></sub>
 </td>
-
-<td align="center">
-<img src="PHOTO-LINK-2" width="120"><br>
-<b>Member 2</b><br>
-Data Collection
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+Model &amp; Ranking<br>
+<sub>Trains + evaluates the model</sub><br>
+<sub>@handle</sub>
 </td>
-
-<td align="center">
-<img src="PHOTO-LINK-3" width="120"><br>
-<b>Member 3</b><br>
-Optimization
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+Model &amp; Ranking<br>
+<sub>Scoring + scheduling</sub><br>
+<sub>@handle</sub>
 </td>
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+Data<br>
+<sub>Ingest + training data</sub><br>
+<sub>@handle</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+Data<br>
+<sub>Confidence + cleaning</sub><br>
+<sub>@handle</sub>
+</td>
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+AI / LLM<br>
+<sub>Text→profile, explanations</sub><br>
+<sub>@handle</sub>
+</td>
+<td align="center" width="175">
+<img src="PHOTO-LINK" width="110"><br>
+<b>Member</b><br>
+Frontend<br>
+<sub>Scrum Master</sub><br>
+<sub>@handle</sub>
+</td>
+<td align="center" width="175"></td>
 </tr>
 </table>
 
@@ -41,77 +98,78 @@ Optimization
 
 # Project Design
 
-Our Personalized Multi-Agent Travel Recommender is designed to create
-personalized and executable travel itineraries based on the user's
-destination, interests, budget, pace, and other preferences.
+_(An overview of **how** we implement the project.)_
 
-The system consists of the following major components:
+![System architecture: how a traveler's request becomes a personalized, executable itinerary](architecture.png)
 
-- **User Input:** The user provides destination and travel preferences.
-- **LLM/NLP:** Converts the user's natural-language preferences into
-  structured traveler information.
-- **Data Collection:** Collects information about attractions, opening
-  hours, costs, and locations.
-- **Recommendation Model:** Ranks places based on how well they match
-  the user's preferences.
-- **Optimizer:** Creates a feasible day-by-day itinerary while considering
-  travel time, opening hours, budget, and pace.
-- **Backend/API:** Connects the different components and manages trip data.
-- **Frontend:** Displays the itinerary and allows the user to make changes.
-### Basic System Flow
+**The idea that lets 7 people build in parallel: data contracts.** Every part of the system
+talks through three fixed data shapes (JSON Schemas), never by reaching into each other's
+code. So each team builds and tests against these shapes independently:
 
-User Input  
-↓  
-LLM / NLP Preference Extraction  
-↓  
-Structured User Preferences  
-↓  
-Travel & Geographic Data  
-↓  
-Optimization Algorithm  
-↓  
-Feasible Day-by-Day Itinerary  
-↓  
-User Interface
+- **TravelerProfile**: everything about the traveler (interest weights, pace, budget, walking
+  tolerance). Produced by the form + the LLM; consumed by the ranker.
+- **Place**: one visitable thing, with `confidence: known / inferred / unknown` on its hours
+  and price. Produced by ingest, consumed by the ranker + scheduler.
+- **Itinerary**: the finished day-by-day plan. Produced by the scheduler; consumed by the UI.
+
+> 📖 Full architecture, the three schemas, and the ML approach live in the code repo:
+> [DESIGN.md](https://github.com/htmw/F2026-Team4/blob/main/DESIGN.md).
+
+**The machine-learning core.** The scorer is a model we *train* (LightGBM, learning-to-rank).
+We evaluate it (NDCG@k) against baselines: popularity, a hand-coded scorer, and an
+LLM-only recommender, to show a trained, personalized recommender produces better trips. See
+the [Diagrams](#architecture-diagrams) below; full ML details are in
+[DESIGN.md](https://github.com/htmw/F2026-Team4/blob/main/DESIGN.md).
 
 ---
 
-<h1>Languages and Tools</h1>
+# Languages and Tools
 
-<h3>Languages</h3>
-
+### Languages
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45" title="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45" height="45" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" title="CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" title="HTML"/>
 </p>
 
-- **Python** 
-- **TypeScript** 
-- **CSS** 
-- **Makefile** 
-- **HTML** 
+- **Python 3.11** — backend, ML, data
+- **TypeScript** — frontend
 
-<h3>Tools and Frameworks</h3>
-
+### Frameworks & Libraries
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45" height="45" title="FastAPI"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" height="45" title="React"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="45" height="45" title="Vite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="45" height="45" title="npm"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45" height="45" title="NumPy"/>
 </p>
 
-- **FastAPI** – Backend API development
-- **React** – Frontend user interface
-- **Vite** – Frontend development and build tool
-- **Node.js / npm** – Frontend environment and package management
-- **uv** – Python dependency management
-- **Ollama** – Local LLM integration
-- **Git & GitHub** – Version control and team collaboration
+- **FastAPI** — the API service
+- **React + Vite** — the frontend
+- **LightGBM** — the trained learning-to-rank recommender (the ML core)
+- **NumPy** — features & evaluation
+- **Ollama** — local open-source LLM
+
+### Data & Storage
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="45" height="45" title="SQLite"/>
+</p>
+
+- **SQLite** → Postgres only if we outgrow it
+- **OpenStreetMap / Overpass** — real place data
+
+### Dev, CI & Testing
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45" title="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" title="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" title="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="45" height="45" title="npm"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="45" height="45" title="pytest"/>
+</p>
+
+- **GitHub + GitHub Actions** — version control + CI (lint + tests on every PR)
+- **uv** — Python dependency management · **make** — one-command tasks
+- **pytest** (Python) · **vitest** (web)
+
+> **Why these:** Boring and reliable over clever.
 
 ---
 
@@ -119,91 +177,194 @@ User Interface
 
 ## Presentations (Sprint Reviews)
 
+_(Each pre-recorded video goes on **both YouTube and GitHub**, and must be **≤ 20 min**. Add the
+slides as **PPT and PDF** on GitHub.)_
+
 ### Sprint 0
+- Deliverable 1 presentation video — YouTube: 🟡 _(due: Sprint 0)_
+- Deliverable 1 presentation video — GitHub (downloadable): 🟡
+- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
 
-#### 1a) Watch Deliverable 1 Presentation Video
+### Sprint 1
+- Deliverable 2 presentation video — YouTube: 🟡 _(due: Sprint 1)_ · GitHub: 🟡
+- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- Prototype: 🟡 · Demo (YouTube + GitHub): 🟡
+- Sprint 1 source code: 🟡 _(link a tagged release of the repo)_
 
-[Watch Sprint 0 Presentation](ADD-YOUTUBE-LINK-HERE)
+### Sprint 2
+- Deliverable 3 presentation video — YouTube: 🟡 _(due: Sprint 2)_ · GitHub: 🟡
+- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- Demo (YouTube + GitHub): 🟡 · Sprint 2 source code: 🟡
 
-#### 1b) Download Deliverable 1 Presentation Video
+### Sprint 3
+- Deliverable 4 presentation video — YouTube: 🟡 _(due: Sprint 3)_ · GitHub: 🟡
+- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- MVP demo (YouTube + GitHub): 🟡 · MVP source code: 🟡
 
+## Sprint Burndown Charts and Completed Tasks
 
+_(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
-#### 1c) Deliverable 1 Presentation Slide as PowerPoint
+- **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
+- **Sprint 1** burndown + completed tasks: 🟡
+- **Sprint 2** burndown + completed tasks: 🟡
+- **Sprint 3** burndown + completed tasks: 🟡
 
+## Sprint Planning
 
+_(A recording of the planning event **before** the sprint's work — YouTube + downloadable.)_
 
-#### Deliverable 1 Presentation Slide as PDF
+- **Sprint 1 planning** (recording): 🟡 _(due: end of Sprint 0)_
+- **Sprint 2 planning** (recording): 🟡
+- **Sprint 3 planning** (recording): 🟡
 
+## Retrospectives
+
+_(A recording of the retro for each sprint — YouTube + downloadable.)_
+
+- **Sprint 0 retrospective**: 🟡 _(due: Sprint 0)_
+- **Sprint 1 retrospective**: 🟡
+- **Sprint 2 retrospective**: 🟡
+- **Sprint 3 retrospective**: 🟡
+
+## Team Working Agreement
+
+- **Meetings:** we meet in person every **Tuesday before class**, with day-to-day coordination async on **WhatsApp**.
+- **Definition of done:** work is done when it's on a branch, passes CI, is reviewed by one
+  teammate, and is merged — not "it works on my machine."
+- **Deadlines:** each person's sprint work is committed **48 hours before** the deadline, not
+  an hour before. No dumping everything on one person to assemble at the end.
+- **Communication:** WhatsApp is our primary channel; reply within ~24h; flag blockers early; ask for help, don't go silent.
+- **If someone can't deliver:** tell the team as soon as you know, so we can re-plan — not on
+  the due date.
+- **Reviews & reminders:** we review each other's PRs; we *do* remind each other, and nobody
+  takes a nudge personally.
+
+Full agreement: [Word](Team-Working-Agreement.docx) · [PDF](Team-Working-Agreement.pdf)
+
+## Architecture Diagrams
+
+**Conceptual architecture** _(draft below, refine by Sprint 1)_:
+
+```mermaid
+flowchart TD
+    UI["Web frontend (React)"] --> API["API / Orchestrator (FastAPI)"]
+    API --> LLMc["LLM layer (Ollama)"]
+    API --> Ranker["Trained ranker (LightGBM)"]
+    API --> Sched["Optimizer / scheduler"]
+    Ranker --> Sched
+    Ingest["Ingest (OSM)"] --> DB[("Places cache / state (SQLite)")]
+    DB --> Ranker
+    DB --> Sched
+    API --> DB
+```
+
+**Sequence — planning a trip** _(draft below, refine by Sprint 1)_:
+
+```mermaid
+sequenceDiagram
+    actor T as Traveler
+    participant W as Frontend
+    participant A as API
+    participant R as Ranker
+    participant S as Scheduler
+    T->>W: enters destination, dates, interests
+    W->>A: POST /plan (TravelerProfile)
+    A->>R: score candidate places
+    R-->>A: ranked places
+    A->>S: schedule top places
+    S-->>A: Itinerary
+    A-->>W: Itinerary (JSON)
+    W-->>T: day-by-day plan
+```
+
+- Conceptual diagram (image on GitHub): 🟡 · Sequence diagram (image): 🟡
+- Class diagram (UML): 🟡 _(due: Sprint 2)_ · Use-case diagram: 🟡 _(due: Sprint 3)_
 
 ---
 
-# Sprint Planning
+# Final Artifacts
 
-## Sprint 1 Planning
+_(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 
-Sprint 1 will focus on establishing the initial technical foundation of the Personalized Multi-Agent Travel Recommender.
+## Final MVP Demo
+- MVP demo video (YouTube + GitHub): 🟡 _(due: Sprint 3)_
 
-The team will divide the project into smaller tasks and assign responsibilities to individual team members.
-
-Initial Sprint 1 activities may include:
-
-- Finalizing project requirements
-- Defining user personas
-- Identifying required travel data
-- Researching APIs and data sources
-- Designing the initial system architecture
-- Setting up the development environment
-- Creating the initial frontend/backend structure
-- Planning the optimization component
-- Defining how user preferences will be extracted
-
-### Sprint 1 Planning Recording
-
-
-
-
+## Application Manuals
+### Technical Paper
+- Draft (Sprint 2) — PDF: 🟡 · Word: 🟡
+- Final (Sprint 3) — PDF: 🟡 · Word: 🟡
+### User Manual
+- PDF: 🟡 · Word: 🟡 _(due: Sprint 3)_
+### Deployment Manual
+- PDF: 🟡 · Word: 🟡 _(due: Sprint 3)_
+### API Documentation
+- PDF: 🟡 · Word: 🟡 _(due: Sprint 3; FastAPI already auto-generates `/docs`)_
 
 ---
 
-# Retrospectives
+# Additional Project Artifacts
 
-## Sprint 0 Retrospective
+## Product Personas (at least 3)
 
-During Sprint 0, the team established the foundation of the project. We discussed the project idea, identified the major system components, assigned initial team responsibilities, and created the project repository and documentation.
+_(Draft below so Sprint 1 is a head start: refine and add a photo/avatar for each. due: Sprint 1.)_
 
-The team also identified areas that require further research, including travel data sources, optimization techniques, LLM integration, and system architecture.
+### Persona 1 -- Maya, 26 · the Food & Nightlife Explorer
+- **About:** solo traveler, flexible budget, walks everywhere, plans very little in advance.
+- **Wants:** authentic local food, lively neighborhoods and nightlife, hidden spots over
+  tourist traps, freedom to be spontaneous.
+- **Frustrations:** generic "top 10" lists, rigid hour-by-hour tours, tourist-trap restaurants.
+- **Quote:** _"Just show me where the locals actually eat and hang out."_
+- **How we help:** high weight on food + nightlife + local experiences; loose pacing; novelty
+  turned up so we surface off-the-beaten-path picks.
 
-For Sprint 1, the team will focus on converting the initial project concept into clearly defined technical tasks and beginning implementation.
+### Persona 2 -- Robert & Linda, 60s · the History & Comfort Couple
+- **About:** retired couple, comfortable budget, low walking tolerance, like structure.
+- **Wants:** museums, architecture, historic sites; a relaxed pace; reliable opening hours; no
+  long walks or backtracking.
+- **Frustrations:** over-packed days, surprise closures, too much time on their feet.
+- **Quote:** _"We'd rather see three places properly than rush through eight."_
+- **How we help:** history/architecture weighted high; low pace + short `max_walk_minutes`;
+  `known` opening hours treated as hard constraints; the confidence markers flag anything unverified.
 
-### Sprint 0 Retrospective Recording
+### Persona 3 -- The Chen Family · two parents + two kids (8 & 11)
+- **About:** budget-conscious family, needs short travel legs and dietary options.
+- **Wants:** parks and kid-friendly attractions, balanced days with breaks, predictable costs.
+- **Frustrations:** adult-only itineraries, expensive days, tiring back-to-back stops.
+- **Quote:** _"We need a plan that works for the kids and the wallet."_
+- **How we help:** nature/family categories weighted up; budget respected as a hard cap;
+  scheduler keeps travel legs short and days from over-packing.
 
+## User Stories and Acceptance Criteria
 
+_(Maintained as a spreadsheet; link the PDF + Excel exports here. Starter stories below.)_
+
+| ID | As a… | I want… | so that… | Acceptance criteria |
+|---|---|---|---|---|
+| US-1 | traveler | to enter my destination, dates, and interests | I get a plan made for me | form validates input; a valid TravelerProfile is produced; an itinerary is returned |
+| US-2 | traveler | to see a day-by-day schedule with times & cost | I know what to do and what it costs | each day lists timed stops; per-stop + total cost shown |
+| US-3 | traveler | to see *why* each place was chosen | I trust the recommendation | every stop shows a short reason |
+| US-4 | traveler | to see which info is estimated vs verified | I know what to double-check | stops with unverified hours/price are visibly marked |
+| US-5 | traveler | to edit my plan in plain language | it fits how I feel today | _(Sprint 2+)_ a natural-language edit updates the affected day |
+
+- User stories (PDF): 🟡 · (Excel): 🟡 _(due: Sprint 1)_
+- Acceptance criteria (PDF): 🟡 · (Excel): 🟡
+
+## Application Test Cases
+
+_(Maintained as a spreadsheet; link the PDF + Excel exports. Starter cases below — the repo's
+automated tests already cover several of these.)_
+
+| ID | Story | Steps | Expected result |
+|---|---|---|---|
+| TC-1 | US-1 | POST `/plan` with a valid profile | 200 OK, response validates against the Itinerary schema |
+| TC-2 | US-1 | POST `/plan` with empty interests | 422, request rejected with a clear error |
+| TC-3 | US-2 | Request a 3-day trip | itinerary has 3 days, each with timed stops |
+| TC-4 | US-4 | Include a place with unverified hours | the itinerary carries a confidence warning |
+
+- Test cases (PDF): 🟡 · (Excel): 🟡 _(each person writes tests for their slice · due: Sprint 1)_
 
 ---
 
-# Team Working Agreement
-
-The team agrees to communicate regularly and work collaboratively throughout the project.
-
-Team members are expected to:
-
-- Attend scheduled team meetings.
-- Complete assigned tasks before the agreed deadline.
-- Inform the team if they cannot complete a task on time.
-- Regularly update their progress.
-- Use GitHub for project collaboration and documentation.
-- Respect the responsibilities and contributions of other team members.
-- Review project progress before each sprint review.
-- Communicate problems or blockers as early as possible.
-
-### Team Working Agreement – Word Document
-
-
-
-### Team Working Agreement – PDF
-
-
-
-
-
+<sub>Structure follows the CS691 wiki checklist. Content is the team's own. Keep it cumulative:
+add each sprint, never delete the last.</sub>
