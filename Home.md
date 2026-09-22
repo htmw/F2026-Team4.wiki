@@ -84,9 +84,8 @@ AI / LLM<br>
 <sub>@handle</sub>
 </td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
-<b>Member</b><br>
-Frontend<br>
+<img src="https://github.com/user-attachments/assets/8c16f6ba-2a56-4dd7-b4cf-2452f518422c" width="110"><br>
+<b>Srija.k</b><br>
 <sub>Scrum Master</sub><br>
 <sub>@handle</sub>
 </td>
