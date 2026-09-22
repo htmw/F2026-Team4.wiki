@@ -1,4 +1,4 @@
-# Wanderwise
+![alt](url)# Wanderwise
 > **Personalized Travel Recommender** · CS691 Capstone · Team F2026-Team4
 
 **Wanderwise** turns a destination and a person's tastes into a **realistic, optimized day-by-day trip**:
@@ -62,14 +62,11 @@ Model &amp; Ranking<br>
 <sub><a href="https://github.com/ram8k">@ram8k</a></sub>
 </td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
-<b>Member</b><br>
-Data<br>
+<img src="https://github.com/user-attachments/assets/7224d026-4517-434d-9d13-4bd38dd25192" width="110"><br>
+<b>Bala Ravi Raja Polisetty</b><br>
 <sub>Integration, testing & evaluation</sub><br>
-<sub>@handle</sub>
+<sub><a href="https://github.com/Bala-Ravi-Raja-Polisetty"</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="175">
 <img src="PHOTO-LINK" width="110"><br>
 <b>Member</b><br>
