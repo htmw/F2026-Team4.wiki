@@ -87,7 +87,7 @@ AI / LLM<br>
 <img src="https://github.com/user-attachments/assets/8c16f6ba-2a56-4dd7-b4cf-2452f518422c" width="110"><br>
 <b>Srija.k</b><br>
 <sub>Scrum Master</sub><br>
-<sub>@handle</sub>
+<sub><a href="https://github.com/srija-2420">@srija-2420</a></sub>
 </td>
 <td align="center" width="175"></td>
 </tr>
