@@ -54,11 +54,12 @@ Model &amp; Ranking<br>
 <sub>@handle</sub>
 </td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
+<img src="https://github.com/user-attachments/assets/3b886fff-d643-42e6-b97b-4a1f07e64855"
+ width="110"><br>
 <b>Member</b><br>
 Model &amp; Ranking<br>
 <sub>Scoring + scheduling</sub><br>
-<sub>@handle</sub>
+<sub><a href="https://github.com/ram8k">@ram8k</a></sub>
 </td>
 <td align="center" width="175">
 <img src="PHOTO-LINK" width="110"><br>
