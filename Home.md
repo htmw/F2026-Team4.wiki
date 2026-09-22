@@ -65,7 +65,7 @@ Model &amp; Ranking<br>
 <img src="PHOTO-LINK" width="110"><br>
 <b>Member</b><br>
 Data<br>
-<sub>Ingest + training data</sub><br>
+<sub>Integration, testing & evaluation</sub><br>
 <sub>@handle</sub>
 </td>
 </tr>
