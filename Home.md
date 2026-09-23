@@ -68,7 +68,7 @@ Model &amp; Ranking<br>
 <sub><a href="https://github.com/Bala-Ravi-Raja-Polisetty">@Bala-Ravi-Raja-Polisetty</a></sub>
 </td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
+<img src="https://github.com/user-attachments/assets/ea9e9e34-a157-4d51-bd0b-6bb7dc1c9295" width="110"><br>
 <b>Member</b><br>
 Data<br>
 <sub>Confidence + cleaning</sub><br>
