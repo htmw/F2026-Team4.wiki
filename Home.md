@@ -72,8 +72,7 @@ Model &amp; Ranking<br>
 <b>Member</b><br>
 Data<br>
 <sub>Confidence + cleaning</sub><br>
-<sub>@handle</sub>
-</td>
+<sub><a href="https://github.com/Sushmakomakula">@Sushmakomakula</a></sub></td>
 <td align="center" width="175">
 <img src="PHOTO-LINK" width="110"><br>
 <b>Member</b><br>
