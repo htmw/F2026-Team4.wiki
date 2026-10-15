@@ -6,7 +6,7 @@ real opening hours, real travel times, real costs, that the traveler can reshape
 language. The engine is a **recommendation model we train ourselves**, not an off-the-shelf
 chatbot.
 
-📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 0
+📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 1
 
 ---
 
@@ -91,7 +91,7 @@ _(An overview of **how** we implement the project.)_
 
 ![System architecture: how a traveler's request becomes a personalized, executable itinerary](architecture.png)
 
-**The idea that lets 7 people build in parallel: data contracts.** Every part of the system
+**The idea that lets 6 people build in parallel: data contracts.** Every part of the system
 talks through three fixed data shapes (JSON Schemas), never by reaching into each other's
 code. So each team builds and tests against these shapes independently:
 
