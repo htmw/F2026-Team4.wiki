@@ -1,4 +1,4 @@
-![alt](url)# Wanderwise
+![alt](url)![alt](url)# Wanderwise
 > **Personalized Travel Recommender** · CS691 Capstone · Team F2026-Team4
 
 **Wanderwise** turns a destination and a person's tastes into a **realistic, optimized day-by-day trip**:
@@ -42,52 +42,45 @@ The traveler can then edit the plan conversationally ("less walking", "more nigh
 <td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/b9043c2a-6d41-4993-98c2-936127d721c7" width="110"><br>
 <b>Syed Ali Ghazi</b><br>
-Lead / Backend / LLM layer<br>
+Lead / Backend / LLM layer/AI<br>
 <sub>Product Owner</sub><br>
 <sub><a href="https://github.com/alighazi288">@alighazi288</a></sub>
 </td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
-<b>Member</b><br>
-Model &amp; Ranking<br>
-<sub>Trains + evaluates the model</sub><br>
-<sub>@handle</sub>
+<img src="https://github.com/user-attachments/assets/0a7ce449-b6ed-45b6-af31-9e0e6749194a" 
+width="110"><br>
+<b>Sidhartha Boddupally</b><br>
+Model & Ranking<br>
+<sub>Developer</sub><br>
+<sub><sub><a href="https://github.com/sid416">@sid416</a></sub></sub>
 </td>
 <td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/3b886fff-d643-42e6-b97b-4a1f07e64855"
  width="110"><br>
 <b>Ramu kommu</b><br>
-Model &amp; Ranking<br>
+Optimizer<br>
 <sub>Scoring + scheduling</sub><br>
 <sub><a href="https://github.com/ram8k">@ram8k</a></sub>
 </td>
 <td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/7224d026-4517-434d-9d13-4bd38dd25192" width="110"><br>
 <b>Bala Ravi Raja Polisetty</b><br>
-<sub>Integration, Testing & Evaluation</sub><br>
+<sub>Integration,Testing</sub><br>
 <sub><a href="https://github.com/Bala-Ravi-Raja-Polisetty">@Bala-Ravi-Raja-Polisetty</a></sub>
 </td>
 <td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/ea9e9e34-a157-4d51-bd0b-6bb7dc1c9295" width="110"><br>
-<b>Member</b><br>
+<b>Sushma</b><br>
 Data<br>
 <sub>Confidence + cleaning</sub><br>
 <sub><a href="https://github.com/Sushmakomakula">@Sushmakomakula</a></sub></td>
 <td align="center" width="175">
-<img src="PHOTO-LINK" width="110"><br>
-<b>Member</b><br>
-AI / LLM<br>
-<sub>Text→profile, explanations</sub><br>
-<sub>@handle</sub>
-</td>
-<td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/8c16f6ba-2a56-4dd7-b4cf-2452f518422c" width="110"><br>
-<b>Srija.k</b><br>
+<b>K.Srija</b><br>
+Developer<br>
 <sub>Scrum Master</sub><br>
 <sub><a href="https://github.com/srija-2420">@srija-2420</a></sub>
 </td>
-<td align="center" width="175"></td>
-</tr>
 </table>
 
 ---
