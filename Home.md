@@ -420,8 +420,9 @@ automated tests already cover several of these.)_
 | TC-3 | US-2 | Request a 3-day trip | itinerary has 3 days, each with timed stops |
 | TC-4 | US-4 | Include a place with unverified hours | the itinerary carries a confidence warning |
 
-- Test cases (PDF): 🟡 · (Excel): 🟡 _(each person writes tests for their slice · due: Sprint 1)_
-
+- **Test Cases (Sprint 1):**
+  - **Excel:** 🟡 [View Test Cases](PASTE_EXCEL_LINK)
+  - **PDF:** 🟡 [View Test Cases](PASTE_PDF_LINK)
 ---
 
 <sub>Structure follows the CS691 wiki checklist. Content is the team's own. Keep it cumulative:
