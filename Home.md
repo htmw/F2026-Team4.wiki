@@ -334,7 +334,7 @@ _(Maintained as a spreadsheet; link the PDF + Excel exports here. Starter storie
 | US-5 | traveler | to edit my plan in plain language | it fits how I feel today | _(Sprint 2+)_ a natural-language edit updates the affected day |
 
 - User stories (PDF): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.pdf1.pdf · (Excel): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.xlsx 
-- Acceptance criteria (PDF):  · (Excel): 🟡
+- Acceptance criteria (PDF):https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.pdf1.pdf  · (Excel): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.xlsx 
 
 ## Application Test Cases
 
