@@ -195,12 +195,15 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 - **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
-- **Sprint 1 Burndown** -
-- **Excel:** - https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Burndown_Chart(METRICCS).xlsx
-  - **PDF:**-https://github.com/htmw/F2026-Team4/blob/main/BURNDOWN%20CHART%20UPDATED.pdf 
--**Completed Tasks:**
-  - **Excel:** [View Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
-  - **PDF:** [View PDF](https://github.com/htmw/F2026-Team4/blob/main/wanderWise_Sprint1_completed_stories.pdf)
+### Sprint 1 Burndown
+
+- **Excel:** [View Burndown Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Burndown_Chart%28METRICCS%29.xlsx)
+- **PDF:** [View Burndown PDF](https://github.com/htmw/F2026-Team4/blob/main/BURNDOWN%20CHART%20UPDATED.pdf)
+
+### Sprint 1 Completed Tasks
+
+- **Excel:** [View Completed Tasks Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
+- **PDF:** [View Completed Tasks PDF](https://github.com/htmw/F2026-Team4/blob/main/wanderWise_Sprint1_completed_stories.pdf)
 - **Sprint 2** burndown + completed tasks: 🟡
 - **Sprint 3** burndown + completed tasks: 🟡
 
