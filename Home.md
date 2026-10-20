@@ -304,33 +304,71 @@ _(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 
 ## Product Personas (at least 3)
 
+![Arjun Mehta persona](https://github.com/htmw/F2026-Team4/blob/testing/Bala-sprint1-frontend/docs/Persona-1-Arjun-Mehta.png?raw=true)
+
+![Sarah Johnson persona](https://github.com/htmw/F2026-Team4/blob/testing/Bala-sprint1-frontend/docs/Persona-2-Sarah-Johnson.png?raw=true)
+
+![Michael Thompson persona](https://github.com/htmw/F2026-Team4/blob/testing/Bala-sprint1-frontend/docs/Persona-3-Michael-Thompson.png?raw=true)
+
 _(Draft below so Sprint 1 is a head start: refine and add a photo/avatar for each. due: Sprint 1.)_
 
-### Persona 1 -- Maya, 26 · the Food & Nightlife Explorer
-- **About:** solo traveler, flexible budget, walks everywhere, plans very little in advance.
-- **Wants:** authentic local food, lively neighborhoods and nightlife, hidden spots over
-  tourist traps, freedom to be spontaneous.
-- **Frustrations:** generic "top 10" lists, rigid hour-by-hour tours, tourist-trap restaurants.
-- **Quote:** _"Just show me where the locals actually eat and hang out."_
-- **How we help:** high weight on food + nightlife + local experiences; loose pacing; novelty
-  turned up so we surface off-the-beaten-path picks.
+### Persona 1 — Arjun Mehta, 24 | Budget-Conscious Student Traveler
 
-### Persona 2 -- Robert & Linda, 60s · the History & Comfort Couple
-- **About:** retired couple, comfortable budget, low walking tolerance, like structure.
-- **Wants:** museums, architecture, historic sites; a relaxed pace; reliable opening hours; no
-  long walks or backtracking.
-- **Frustrations:** over-packed days, surprise closures, too much time on their feet.
-- **Quote:** _"We'd rather see three places properly than rush through eight."_
-- **How we help:** history/architecture weighted high; low pace + short `max_walk_minutes`;
-  `known` opening hours treated as hard constraints; the confidence markers flag anything unverified.
+- **Age:** 24
+- **Education:** MSc Computer Science (in progress)
+- **Hometown:** Pune, India
+- **Family:** Single
+- **Occupation:** Graduate student and part-time teaching assistant
+- **About:** Arjun travels between semesters on a tight budget. He spends hours researching attractions but wants to avoid backtracking and overspending.
+- **Goals:**
+  - Stay within a fixed trip budget.
+  - Visit important tourist attractions.
+  - Reduce travel time between stops.
+- **Frustrations:**
+  - Generic itineraries suggest expensive activities.
+  - Attractions are too far apart.
+  - Opening hours and prices may be outdated.
+- **Quote:** *"I want to explore the city without exceeding my budget or wasting time between places."*
+- **How WanderWise Helps:** Budget-aware ranking, verified hours and costs, and walking-limit preferences.
 
-### Persona 3 -- The Chen Family · two parents + two kids (8 & 11)
-- **About:** budget-conscious family, needs short travel legs and dietary options.
-- **Wants:** parks and kid-friendly attractions, balanced days with breaks, predictable costs.
-- **Frustrations:** adult-only itineraries, expensive days, tiring back-to-back stops.
-- **Quote:** _"We need a plan that works for the kids and the wallet."_
-- **How we help:** nature/family categories weighted up; budget respected as a hard cap;
-  scheduler keeps travel legs short and days from over-packing.
+### Persona 2 — Sarah Johnson, 38 | Parent Planning a Family Vacation
+
+- **Age:** 38
+- **Education:** BBA, Marketing
+- **Hometown:** Chicago, USA
+- **Family:** Married, two children aged 7 and 10
+- **Occupation:** Marketing manager
+- **About:** Sarah plans family vacations and needs a flexible, comfortable schedule that works for both children and adults.
+- **Goals:**
+  - Find activities suitable for adults and children.
+  - Keep each day comfortable and flexible.
+  - Minimize travel between attractions.
+- **Frustrations:**
+  - Generic itineraries include too many activities.
+  - Children get tired during long walks.
+  - Delays can disrupt the whole day's schedule.
+- **Quote:** *"I want my family to enjoy the trip without rushing, walking too much, or missing breaks."*
+- **How WanderWise Helps:** Family-friendly filters, meal and rest breaks, and easy itinerary re-planning.
+
+### Persona 3 — Michael Thompson, 63 | Traveler with Limited Mobility
+
+- **Age:** 63
+- **Education:** B.Ed, History
+- **Hometown:** Manchester, UK
+- **Family:** Married
+- **Occupation:** Retired secondary-school teacher
+- **About:** Michael enjoys visiting historical and cultural attractions but needs a physically manageable itinerary because walking long distances is difficult.
+- **Goals:**
+  - Visit historical and cultural attractions.
+  - Avoid long walks and rushed schedules.
+  - Access dependable accessibility information.
+- **Frustrations:**
+  - Generic itineraries assume visitors can walk long distances.
+  - Accessibility information is often missing.
+  - Overcrowded schedules cause exhaustion.
+- **Quote:** *"I need to know my itinerary is physically manageable before I begin the trip."*
+- **How WanderWise Helps:** Accessibility filters, shorter routes and rest time, and confidence warnings for unverified details.
+
 
 
 ## Product Personas — Sprint 1
