@@ -192,7 +192,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 - **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
-- **Sprint 1** burndown + completed tasks: 🟡
+- **Sprint 1** burndown + completed tasks: 
 - **Sprint 2** burndown + completed tasks: 🟡
 - **Sprint 3** burndown + completed tasks: 🟡
 
