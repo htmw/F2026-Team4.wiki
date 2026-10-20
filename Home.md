@@ -421,7 +421,7 @@ automated tests already cover several of these.)_
 | TC-4 | US-4 | Include a place with unverified hours | the itinerary carries a confidence warning |
 
 - **Test Cases (Sprint 1):**
-  - **Excel:** 🟡 [View Test Cases](PASTE_EXCEL_LINK)
+  - **Excel:** 🟡 [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).xlsx)
   - **PDF:** 🟡 [View Test Cases](PASTE_PDF_LINK)
 ---
 
