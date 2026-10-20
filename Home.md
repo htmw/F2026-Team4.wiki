@@ -193,7 +193,8 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 - **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
 - **Sprint 1 Burndown** -
-- **Excel:** 
+- **Excel:** - 
+  - **PDF:** 
   - **PDF:** 
 **Completed Tasks:**
   - **Excel:** [View Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
