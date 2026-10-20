@@ -212,7 +212,7 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 _(A recording of the planning event **before** the sprint's work - YouTube + downloadable.)_
 
 - **Sprint 1 planning**: [Watch on Youtube](https://youtu.be/rKPDd_JMUxY) · [Download recording](Sprint1-planning.mp4)
-- **Sprint 2 planning** (recording): 🟡
+- **Sprint 2 planning**:[Watch on YouTube] (https://youtu.be/ox5UztGZ88o)
 - **Sprint 3 planning** (recording): 🟡
 
 ## Retrospectives
