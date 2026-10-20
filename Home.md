@@ -333,7 +333,7 @@ _(Maintained as a spreadsheet; link the PDF + Excel exports here. Starter storie
 | US-4 | traveler | to see which info is estimated vs verified | I know what to double-check | stops with unverified hours/price are visibly marked |
 | US-5 | traveler | to edit my plan in plain language | it fits how I feel today | _(Sprint 2+)_ a natural-language edit updates the affected day |
 
-- User stories (PDF): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.pdf1.pdf · (Excel): 🟡 _(due: Sprint 1)_
+- User stories (PDF): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.pdf1.pdf · (Excel): https://github.com/htmw/F2026-Team4/blob/main/docs/WanderWise_Sprint1_User_Stories_35.xlsx 
 - Acceptance criteria (PDF):  · (Excel): 🟡
 
 ## Application Test Cases
