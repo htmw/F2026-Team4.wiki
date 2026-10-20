@@ -172,7 +172,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 - Slides: ([PowerPoint](Sprint0-Presentation.pptx)) · Slides: ([PDF](Sprint0-Presentation.pdf))
 
 ### Sprint 1
-- Deliverable 2 presentation video - YouTube: 🟡 _(due: Sprint 1)_ · GitHub: 🟡
+- Deliverable 2 presentation video - YouTube: 🟡 _(https://youtu.be/4wKwaMzufzI)_ · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
 - Prototype: 🟡 · Demo (YouTube + GitHub): 🟡
 - Sprint 1 source code: 🟡 _(link a tagged release of the repo)_
