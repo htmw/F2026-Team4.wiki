@@ -332,6 +332,66 @@ _(Draft below so Sprint 1 is a head start: refine and add a photo/avatar for eac
 - **How we help:** nature/family categories weighted up; budget respected as a hard cap;
   scheduler keeps travel legs short and days from over-packing.
 
+
+## Product Personas — Sprint 1
+
+### Persona 1 — Arjun Mehta, 24 | Budget-Conscious Student Traveler
+
+- **Age:** 24
+- **Education:** MSc Computer Science (in progress)
+- **Hometown:** Pune, India
+- **Family:** Single
+- **Occupation:** Graduate student and part-time teaching assistant
+- **About:** Arjun travels between semesters on a tight budget. He spends hours researching attractions but wants to avoid backtracking and overspending.
+- **Goals:**
+  - Stay within a fixed trip budget.
+  - Visit important tourist attractions.
+  - Reduce travel time between stops.
+- **Frustrations:**
+  - Generic itineraries suggest expensive activities.
+  - Attractions are too far apart.
+  - Opening hours and prices may be outdated.
+- **Quote:** *"I want to explore the city without exceeding my budget or wasting time between places."*
+- **How WanderWise Helps:** Budget-aware ranking, verified hours and costs, and walking-limit preferences.
+
+### Persona 2 — Sarah Johnson, 38 | Parent Planning a Family Vacation
+
+- **Age:** 38
+- **Education:** BBA, Marketing
+- **Hometown:** Chicago, USA
+- **Family:** Married, two children aged 7 and 10
+- **Occupation:** Marketing manager
+- **About:** Sarah plans family vacations and needs a flexible, comfortable schedule that works for both children and adults.
+- **Goals:**
+  - Find activities suitable for adults and children.
+  - Keep each day comfortable and flexible.
+  - Minimize travel between attractions.
+- **Frustrations:**
+  - Generic itineraries include too many activities.
+  - Children get tired during long walks.
+  - Delays can disrupt the whole day's schedule.
+- **Quote:** *"I want my family to enjoy the trip without rushing, walking too much, or missing breaks."*
+- **How WanderWise Helps:** Family-friendly filters, meal and rest breaks, and easy itinerary re-planning.
+
+### Persona 3 — Michael Thompson, 63 | Traveler with Limited Mobility
+
+- **Age:** 63
+- **Education:** B.Ed, History
+- **Hometown:** Manchester, UK
+- **Family:** Married
+- **Occupation:** Retired secondary-school teacher
+- **About:** Michael enjoys visiting historical and cultural attractions but needs a physically manageable itinerary because walking long distances is difficult.
+- **Goals:**
+  - Visit historical and cultural attractions.
+  - Avoid long walks and rushed schedules.
+  - Access dependable accessibility information.
+- **Frustrations:**
+  - Generic itineraries assume visitors can walk long distances.
+  - Accessibility information is often missing.
+  - Overcrowded schedules cause exhaustion.
+- **Quote:** *"I need to know my itinerary is physically manageable before I begin the trip."*
+- **How WanderWise Helps:** Accessibility filters, shorter routes and rest time, and confidence warnings for unverified details.
+
 ## User Stories and Acceptance Criteria
 
 _(Maintained as a spreadsheet; link the PDF + Excel exports here. Starter stories below.)_
