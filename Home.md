@@ -173,7 +173,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ### Sprint 1
 - Deliverable 2 presentation video - YouTube: 🟡 _(https://youtu.be/4wKwaMzufzI)_ · GitHub: 🟡
-- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- Slides (PowerPoint): https://github.com/htmw/F2026-Team4/blob/main/SPRINT%201%20POWERPOINT.pptx· Slides (PDF): 🟡
 - Prototype: 🟡 · Demo (YouTube + GitHub): 🟡
 - Sprint 1 source code: 🟡 _(link a tagged release of the repo)_
 
