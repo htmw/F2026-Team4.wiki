@@ -212,7 +212,7 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 _(A recording of the planning event **before** the sprint's work - YouTube + downloadable.)_
 
 - **Sprint 1 planning:** [Watch on YouTube](https://youtu.be/rKPDd_JMUxY) · [Download recording](https://github.com/htmw/F2026-Team4/wiki/Sprint1-planning.mp4)
-- **Sprint 2 planning:** [Watch on YouTube](https://youtu.be/ox5UztGZ88o) · Download recording: 🟡 Pending
+- **Sprint 2 planning:** [Watch on YouTube](https://youtu.be/ox5UztGZ88o) · Download recording:(https://drive.google.com/file/d/1r29-mjlUEfu7vIlEJKWw-Gf3OuxvCSjN/view?usp=sharing)
 - **Sprint 3 planning** (recording): 🟡
 
 ## Retrospectives
