@@ -220,7 +220,7 @@ _(A recording of the planning event **before** the sprint's work - YouTube + dow
 _(A recording of the retro for each sprint — YouTube + downloadable.)_
 
 - **Sprint 0 retrospective**: [Watch on Youtube](https://youtu.be/W9WPLBnQMI0) · [Download recording](Sprint0-retrospective.mp4)
-- **Sprint 1 retrospective**:  [Watch on Youtube](https://youtu.be/lgjurIbAln4)
+- **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording](https://drive.google.com/file/d/1EGEkBWrP_9MnwzemNmGB31UIknYF2AvT/view?usp=sharing)
 - **Sprint 2 retrospective**: 🟡
 - **Sprint 3 retrospective**: 🟡
 
