@@ -178,7 +178,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
   
 - Slides: [PowerPoint (downloadable)](https://github.com/htmw/F2026-Team4/raw/refs/heads/main/SPRINT%201%20POWERPOINT.pptx) · Slides: ([PDF](https://github.com/htmw/F2026-Team4/blob/main/SPRINT%201%20POWER%20POINT%20PDF.pdf))
 - Prototype — [WanderWise Frontend](https://github.com/htmw/F2026-Team4/tree/main/web)
-- Demo — [YouTube](https://youtu.be/nGg_m3QK7qI) · [GitHub](PASTE_DEMO_GITHUB_LINK_HERE)
+- Demo — [YouTube](https://youtu.be/nGg_m3QK7qI) · [GitHub](https://github.com/htmw/F2026-Team4/raw/refs/heads/main/Video%20DEMO.mp4)
 - Sprint 1 source code — [GitHub Tagged Release](https://github.com/htmw/F2026-Team4)
 
 ### Sprint 2
