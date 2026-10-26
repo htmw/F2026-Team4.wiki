@@ -65,7 +65,8 @@ Optimizer<br>
 <td align="center" width="175">
 <img src="https://github.com/user-attachments/assets/7224d026-4517-434d-9d13-4bd38dd25192" width="110"><br>
 <b>Bala Ravi Raja Polisetty</b><br>
-<sub>Integration,Testing</sub><br>
+Data<br>
+<sub>Training, validation & test datasets</sub><br>
 <sub><a href="https://github.com/Bala-Ravi-Raja-Polisetty">@Bala-Ravi-Raja-Polisetty</a></sub>
 </td>
 <td align="center" width="175">
