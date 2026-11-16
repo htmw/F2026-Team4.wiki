@@ -162,7 +162,15 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 > **Why these:** Boring and reliable over clever.
 
 ---
+# WanderWise Final Artifacts
 
+## Application Manuals
+
+### WanderWise Technical Paper
+
+- **View Technical Paper as PDF:** [Coming Soon](#)
+- **Download Technical Paper as Word Document:** [Coming Soon](#)
+---
 # CS691 Deliverables
 
 ## Presentations (Sprint Reviews)
