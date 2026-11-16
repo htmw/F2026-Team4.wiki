@@ -191,7 +191,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 - Sprint 1 source code — [GitHub Tagged Release](https://github.com/htmw/F2026-Team4)
 
 ### Sprint 2
-- **Sprint 2 Presentation (YouTube):** [Watch Video](https://youtu.be/vdT4frHneew)
+- **Sprint 2 Presentation (YouTube):** [Watch Recording](https://youtu.be/vdT4frHneew)
 - **Sprint 2 Presentation Video:** [Download Recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Presentation.mp4)
 
 - **Slides (PowerPoint):** [Download Sprint 2 PowerPoint](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Final.pptx)
