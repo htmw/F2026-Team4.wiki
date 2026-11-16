@@ -182,8 +182,8 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ### Sprint 1
 
-- Deliverable 2 presentation video — [YouTube](https://youtu.be/4wKwaMzufzI)
-- Deliverable 2 presentation video — [GitHub (downloadable)](https://github.com/htmw/F2026-Team4/releases/download/sprint1-video/WanderWise.CS.691.Team.4.Sprint.1.Presentation.mp4)
+- **Sprint 1 Presentation (YouTube):** [Watch Recording](https://youtu.be/4wKwaMzufzI)
+- **Sprint 1 Presentation (GitHub):** [Download Recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/WanderWise_Sprint1_Presentation.mp4)
   
 - **Sprint 1 Presentation (PowerPoint):** [Download PPT](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pptx)
 - **Sprint 1 Presentation (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pdf)
