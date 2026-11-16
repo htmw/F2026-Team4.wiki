@@ -193,7 +193,9 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 ### Sprint 2
 
 - Deliverable 3 presentation video — YouTube: 🟡 · GitHub: 🟡
-- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- **Slides (PowerPoint):** [View Sprint 2 PowerPoint](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint2-Presentation/WanderWise_Sprint2_PPT.pptx.pptx)
+
+- **Slides (PDF):** [View Sprint 2 PDF](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint2-Presentation/Wanderwise-Sprint2-ppt%20for%20presentation.pdf)
 - Demo (YouTube + GitHub): 🟡
 - **Sprint 2 Source Code:** [View Source Code](https://github.com/htmw/F2026-Team4)
 
