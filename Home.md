@@ -496,6 +496,12 @@ automated tests already cover several of these.)_
 - **Test Cases (Sprint 1):**
   - **Excel:** [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).xlsx)
   - **PDF:**  [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).pdf)
+
+### Sprint 2 Application Test Cases
+
+- **Excel:** [View Test Cases Excel](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.xlsx)
+
+- **PDF:** [View Test Cases PDF](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.pdf)
 ---
 
 <sub>Structure follows the CS691 wiki checklist. Content is the team's own. Keep it cumulative:
