@@ -295,8 +295,17 @@ sequenceDiagram
     W-->>T: day-by-day plan
 ```
 
-- Conceptual diagram (image on GitHub): 🟡 · Sequence diagram (image): 🟡
-- Class diagram (UML): 🟡 _(due: Sprint 2)_ · Use-case diagram: 🟡 _(due: Sprint 3)_
+### Conceptual Diagram
+[View Conceptual Architecture Diagram](PASTE_GITHUB_IMAGE_LINK)
+
+### Sequence Diagram
+[View Sequence Diagram](PASTE_GITHUB_IMAGE_LINK)
+
+### Class Diagram (UML)
+[View Class Diagram](PASTE_GITHUB_IMAGE_LINK)
+
+### Use-Case Diagram
+🟡 Pending — Sprint 3
 
 ---
 
