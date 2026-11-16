@@ -214,7 +214,15 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 - **Excel:** [View Completed Tasks Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
 - **PDF:** [View Completed Tasks PDF](https://github.com/htmw/F2026-Team4/blob/main/wanderWise_Sprint1_completed_stories.pdf)
-- **Sprint 2** burndown + completed tasks: 🟡
+### Sprint 2 Burndown
+
+- **Excel:** 🟡 [View Sprint 2 Burndown Excel](#)
+- **PDF:** 🟡 [View Sprint 2 Burndown PDF](#)
+
+### Sprint 2 Completed Tasks
+
+- **Excel:** 🟡 [View Sprint 2 Completed Tasks Excel](#)
+- **PDF:** 🟡 [View Sprint 2 Completed Tasks PDF](#)
 - **Sprint 3** burndown + completed tasks: 🟡
 
 ## Sprint Planning
