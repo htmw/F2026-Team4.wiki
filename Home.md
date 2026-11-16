@@ -192,12 +192,15 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ### Sprint 2
 
-- Deliverable 3 presentation video — YouTube: 🟡 · GitHub: 🟡
-- **Slides (PowerPoint):** [View Sprint 2 PowerPoint](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint2-Presentation/WanderWise_Sprint2_Final.pptx)
-- **Slides (PDF):** [View Sprint 2 PDF](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint2-Presentation/Wanderwise-Sprint2-ppt%20for%20presentation.pdf)
-- Demo (YouTube + GitHub): 🟡
+- Deliverable 3 presentation video — YouTube: Pending · GitHub: Pending
+
+- **Slides (PowerPoint):** [Download Sprint 2 PowerPoint](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Final.pptx)
+
+- **Slides (PDF):** [Download Sprint 2 PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/Wanderwise-Sprint2-ppt%20for%20presentation.pdf)
+
 - **Sprint 2 Source Code:** [View Source Code](https://github.com/htmw/F2026-Team4)
 
+- Demo (YouTube + GitHub): Pending
 ### Sprint 3
 - Deliverable 4 presentation video — YouTube: 🟡 _(due: Sprint 3)_ · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
@@ -217,15 +220,16 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 - **Excel:** [View Completed Tasks Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
 - **PDF:** [View Completed Tasks PDF](https://github.com/htmw/F2026-Team4/blob/main/wanderWise_Sprint1_completed_stories.pdf)
+
 ### Sprint 2 Burndown
 
-- **Excel:** [View Sprint 2 Burndown Excel](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Metrics.xlsx)
-- **PDF:** [View Sprint 2 Burndown PDF](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Metrics.pdf)
+- **Excel:** [Download Sprint 2 Metrics Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Metrics.xlsx)
+- **PDF:** [Download Sprint 2 Metrics PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/Sprint2_Metrics.pdf)
 
 ### Sprint 2 Completed Tasks
 
-- **Excel:** 🟡 [View Sprint 2 Completed Tasks Excel](#)
-- **PDF:** 🟡 [View Sprint 2 Completed Tasks PDF](#)
+- **Excel:** [Download Sprint 2 Completed Tasks Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Completed_Tasks.xlsx)
+- **PDF:** [Download Sprint 2 Completed Tasks PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Completed_Tasks.pdf)
 - **Sprint 3** burndown + completed tasks: 🟡
 
 ## Sprint Planning
@@ -498,10 +502,8 @@ automated tests already cover several of these.)_
   - **PDF:**  [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).pdf)
 
 - **Test Cases (Sprint 2):**
-
-  - **Excel:** [View Test Cases Excel](https://github.com/htmw/F2026-Team4/blob/main/Documents/WanderWise_Sprint2_Application_Test_Cases.xlsx)
-
-  - **PDF:** [View Test Cases PDF](https://github.com/htmw/F2026-Team4/blob/main/Documents/WanderWise_Sprint2_Application_Test_Cases.pdf)
+  - **Excel:** [Download Test Cases Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.xlsx)
+  - **PDF:** [Download Test Cases PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.pdf)
 ---
 
 <sub>Structure follows the CS691 wiki checklist. Content is the team's own. Keep it cumulative:
