@@ -191,9 +191,11 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 - Sprint 1 source code — [GitHub Tagged Release](https://github.com/htmw/F2026-Team4)
 
 ### Sprint 2
-- Deliverable 3 presentation video — YouTube: 🟡 _(due: Sprint 2)_ · GitHub: 🟡
+
+- Deliverable 3 presentation video — YouTube: 🟡 · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
-- Demo (YouTube + GitHub): 🟡 · Sprint 2 source code: 🟡
+- Demo (YouTube + GitHub): 🟡
+- **Sprint 2 Source Code:** [View Source Code](https://github.com/htmw/F2026-Team4)
 
 ### Sprint 3
 - Deliverable 4 presentation video — YouTube: 🟡 _(due: Sprint 3)_ · GitHub: 🟡
