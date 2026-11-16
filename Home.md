@@ -295,14 +295,19 @@ sequenceDiagram
     W-->>T: day-by-day plan
 ```
 
-### Conceptual Diagram
-[View Conceptual Architecture Diagram](PASTE_GITHUB_IMAGE_LINK)
+## Architecture Diagram
+
+### Conceptual Architecture Diagram
+[View Conceptual Architecture Diagram](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Architecture_Diagram%20(1).png)
+
+### Context Diagram
+[View Context Diagram](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Context_Diagram%20(1).png)
 
 ### Sequence Diagram
-[View Sequence Diagram](PASTE_GITHUB_IMAGE_LINK)
+[View Sequence Diagram](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Wiki_Sequence_Diagram.png)
 
 ### Class Diagram (UML)
-[View Class Diagram](PASTE_GITHUB_IMAGE_LINK)
+[View Class Diagram](https://github.com/htmw/F2026-Team4/blob/main/Documents/Sprint-2/WanderWise_Sprint2_Class_Diagram%20(1).png)
 
 ### Use-Case Diagram
 🟡 Pending — Sprint 3
