@@ -192,7 +192,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ### Sprint 2
 
-- Deliverable 3 presentation video — YouTube: Pending · GitHub: Pending
+- **Sprint 2 Presentation Video:** [Download Recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Presentation.mp4)
 
 - **Slides (PowerPoint):** [Download Sprint 2 PowerPoint](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Final.pptx)
 
