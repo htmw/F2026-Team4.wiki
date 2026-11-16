@@ -185,7 +185,8 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 - Deliverable 2 presentation video — [YouTube](https://youtu.be/4wKwaMzufzI)
 - Deliverable 2 presentation video — [GitHub (downloadable)](https://github.com/htmw/F2026-Team4/releases/download/sprint1-video/WanderWise.CS.691.Team.4.Sprint.1.Presentation.mp4)
   
-- Slides: [PowerPoint (downloadable)](https://github.com/htmw/F2026-Team4/raw/refs/heads/main/SPRINT%201%20POWERPOINT.pptx) · Slides: ([PDF](https://github.com/htmw/F2026-Team4/blob/main/SPRINT%201%20POWER%20POINT%20PDF.pdf))
+- **Sprint 1 Presentation (PowerPoint):** [Download PPT](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pptx)
+- **Sprint 1 Presentation (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pdf)
 - Prototype — [WanderWise Frontend](https://github.com/htmw/F2026-Team4/tree/main/web)
 - Demo — [YouTube](https://youtu.be/nGg_m3QK7qI) · [GitHub](https://github.com/htmw/F2026-Team4/raw/refs/heads/main/Video%20DEMO.mp4)
 - Sprint 1 source code — [GitHub Tagged Release](https://github.com/htmw/F2026-Team4)
@@ -213,13 +214,12 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 - **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
 ### Sprint 1 Burndown
 
-- **Excel:** [View Burndown Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Burndown_Chart%28METRICCS%29.xlsx)
-- **PDF:** [View Burndown PDF](https://github.com/htmw/F2026-Team4/blob/main/BURNDOWN%20CHART%20UPDATED.pdf)
+- **Sprint 1 Burndown Chart (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Burndown.pdf)
+- **Sprint 1 Burndown Chart (Excel):** [Download Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Burndown.xlsx)
 
 ### Sprint 1 Completed Tasks
-
-- **Excel:** [View Completed Tasks Excel](https://github.com/htmw/F2026-Team4/blob/main/WanderWise_Sprint1_Completed_Stories.xlsx)
-- **PDF:** [View Completed Tasks PDF](https://github.com/htmw/F2026-Team4/blob/main/wanderWise_Sprint1_completed_stories.pdf)
+- **Sprint 1 Completed Stories (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Completed_Stories.pdf)
+- **Sprint 1 Completed Stories (Excel):** [Download Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Completed_Stories.xlsx)
 
 ### Sprint 2 Burndown
 
