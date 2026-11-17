@@ -168,8 +168,8 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 ### WanderWise Technical Paper
 
-- **View Technical Paper as PDF:** [Coming Soon](#)
-- **Download Technical Paper as Word Document:** [Coming Soon](#)
+
+- **WanderWise IEEE Technical Paper:** [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.pdf) · [Download Word Document](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.docx)
 ---
 # CS691 Deliverables
 
