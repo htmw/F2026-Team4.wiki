@@ -6,7 +6,7 @@ real opening hours, real travel times, real costs, that the traveler can reshape
 language. The engine is a **recommendation model we train ourselves**, not an off-the-shelf
 chatbot.
 
-📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 1
+📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 2
 
 ---
 
@@ -237,19 +237,20 @@ _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
 _(A recording of the planning event **before** the sprint's work - YouTube + downloadable.)_
 
-- **Sprint 1 planning:** [Watch on YouTube](https://youtu.be/rKPDd_JMUxY) · [Download recording](https://github.com/htmw/F2026-Team4/wiki/Sprint1-planning.mp4)
-- **Sprint 2 Planning (YouTube):** [Watch Recording](https://youtu.be/vV4vsM2_OI4)
-- **Sprint 2 Planning (GitHub):** [Download Recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Planning.mp4)
+- **Sprint 1 planning:** [Watch on YouTube](https://youtu.be/rKPDd_JMUxY) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Sprint1-planning.mp4)
+- **Sprint 2 planning:** [Watch on YouTube](https://youtu.be/vV4vsM2_OI4) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Planning.mp4)
+- **Sprint 3 planning:** Pending
+
 - **Sprint 3 planning** (recording): 🟡
 
 ## Retrospectives
 
 _(A recording of the retro for each sprint — YouTube + downloadable.)_
 
-- **Sprint 0 retrospective**: [Watch on Youtube](https://youtu.be/W9WPLBnQMI0) · [Download recording](Sprint0-retrospective.mp4)
-- **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording](https://drive.google.com/file/d/1EGEkBWrP_9MnwzemNmGB31UIknYF2AvT/view?usp=sharing)
-- **Sprint 2 Retrospective (YouTube):** [Watch Recording](https://youtu.be/aE5YVyyYIHo)
-- **Sprint 2 Retrospective (GitHub):** [Download Recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Retrospective.mp4)
+
+- **Sprint 0 retrospective:** [Watch on YouTube](https://youtu.be/W9WPLBnQMI0) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Sprint0-retrospective.mp4)
+- **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording (Google Drive)](https://drive.google.com/file/d/1EGEkBWrP_9MnwzemNmGB31UIknYF2AvT/view?usp=sharing)
+- **Sprint 2 retrospective:** [Watch on YouTube](https://youtu.be/aE5YVyyYIHo) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Retrospective.mp4)
 - **Sprint 3 retrospective**: 🟡
 
 ## Team Working Agreement
