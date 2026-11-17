@@ -193,7 +193,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 - **Sprint 2 Source Code:** [View Source Code](https://github.com/htmw/F2026-Team4)
 
-- Demo (YouTube + GitHub): Pending
+- **Sprint 2 Demo:** [Watch on YouTube](https://youtu.be/2sTqkZ90e_w) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Demo.mp4)
 ### Sprint 3
 - Deliverable 4 presentation video — YouTube: 🟡 _(due: Sprint 3)_ · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
