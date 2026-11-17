@@ -162,15 +162,6 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 > **Why these:** Boring and reliable over clever.
 
 ---
-# WanderWise Final Artifacts
-
-## Application Manuals
-
-### WanderWise Technical Paper
-
-
-- **WanderWise IEEE Technical Paper:** [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.pdf) · [Download Word Document](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.docx)
----
 # CS691 Deliverables
 
 ## Presentations (Sprint Reviews)
@@ -212,7 +203,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 
 _(One chart **per sprint**, showing only that sprint's tasks/stories.)_
 
-- **Sprint 0** completed tasks + burndown: 🟡 _(due: Sprint 0)_
+- **Sprint 0** completed tasks + burndown:  _(due: Sprint 0)_
 ### Sprint 1 Burndown
 
 - **Sprint 1 Burndown Chart (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Burndown.pdf)
@@ -332,7 +323,8 @@ _(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 
 ## Application Manuals
 ### Technical Paper
-- Draft (Sprint 2) — PDF: 🟡 · Word: 🟡
+
+- **WanderWise IEEE Technical Paper:** [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.pdf) · [Download Word Document](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.docx)
 - Final (Sprint 3) — PDF: 🟡 · Word: 🟡
 ### User Manual
 - PDF: 🟡 · Word: 🟡 _(due: Sprint 3)_
@@ -502,8 +494,8 @@ automated tests already cover several of these.)_
 | TC-4 | US-4 | Include a place with unverified hours | the itinerary carries a confidence warning |
 
 - **Test Cases (Sprint 1):**
-  - **Excel:** [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).xlsx)
-  - **PDF:**  [View Test Cases](https://github.com/htmw/F2026-Team4/blob/main/Wanderwise-Sprint1-Test-Cases%20(1).pdf)
+  - **Excel:** [Download Test Cases](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Test_Cases.xlsx)
+  - **PDF:** [View Test Cases](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Test_Cases.pdf)
 
 - **Test Cases (Sprint 2):**
   - **Excel:** [Download Test Cases Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.xlsx)
