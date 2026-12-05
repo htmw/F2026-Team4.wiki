@@ -1,12 +1,11 @@
-![alt](url)![alt](url)# Wanderwise
-> **Personalized Travel Recommender** · CS691 Capstone · Team F2026-Team4
+<img width="240" alt="wanderwise-logo" src="https://github.com/user-attachments/assets/ec4738db-64c4-4184-a0ff-306287adfbe3" />
 
 **Wanderwise** turns a destination and a person's tastes into a **realistic, optimized day-by-day trip**:
 real opening hours, real travel times, real costs, that the traveler can reshape in plain
 language. The engine is a **recommendation model we train ourselves**, not an off-the-shelf
 chatbot.
 
-📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 2
+📦 **Code repository:** https://github.com/htmw/F2026-Team4 · **Current sprint:** Sprint 3
 
 ---
 
