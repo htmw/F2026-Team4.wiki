@@ -1,4 +1,6 @@
-<img width="240" alt="wanderwise-logo" src="https://github.com/user-attachments/assets/ec4738db-64c4-4184-a0ff-306287adfbe3" />
+<p align="center">
+  <img width="340" alt="Wanderwise logo" src="https://github.com/user-attachments/assets/ec4738db-64c4-4184-a0ff-306287adfbe3" />
+</p>
 
 **Wanderwise** turns a destination and a person's tastes into a **realistic, optimized day-by-day trip**:
 real opening hours, real travel times, real costs, that the traveler can reshape in plain
