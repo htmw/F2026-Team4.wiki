@@ -321,6 +321,7 @@ sequenceDiagram
 ### Use-Case Diagram
 
 [View Use-Case Diagram](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_UML_Use_Case_Diagram.png)
+
 ---
 
 # Final Artifacts
