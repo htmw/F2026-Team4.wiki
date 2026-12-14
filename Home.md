@@ -335,7 +335,7 @@ _(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 ### Technical Paper
 
 - **WanderWise IEEE Technical Paper:** [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.pdf) · [Download Word Document](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Technical_Paper.docx)
-- Final (Sprint 3) — PDF: 🟡 · Word: 🟡
+- **Final Technical Paper (Sprint 3):** [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Sprint3_Final_Technical_Paper.pdf) · [Download Word Document](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Technical-Paper/WanderWise_Sprint3_Final_Technical_Paper.docx)
 ### User Manual
 - [View / Download User Manual (PDF)](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-User-Manual.pdf) · [Download User Manual (Word)](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-User-Manual.docx)
 ### Deployment Manual
