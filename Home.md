@@ -340,7 +340,9 @@ _(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 ### Deployment Manual
 - [View / Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-Deployment-Manual.pdf) · [Download Word](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-Deployment-Manual.docx)
 ### API Documentation
-- PDF: 🟡 · Word: 🟡 _(due: Sprint 3; FastAPI already auto-generates `/docs`)_
+- **Live docs:** [Open WanderWise API Docs](https://wanderwise-api-97zn.onrender.com/docs)
+- **PDF:** [View API Reference](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_API_Documentation.pdf)
+- **Word:** [Download API Reference](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_API_Documentation.docx)
 
 ---
 
