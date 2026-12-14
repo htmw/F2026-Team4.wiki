@@ -431,6 +431,11 @@ _(Maintained as a spreadsheet; link the PDF + Excel exports here. Starter storie
 
 - **Sprint 2 User Stories and Acceptance Criteria:** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_User_Stories_Acceptance_Criteria.pdf) · [Download Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_User_Stories_Acceptance_Criteria.xlsx)
 
+### Sprint 3 User Stories and Acceptance Criteria
+
+- **Excel:** [Download Sprint 3 User Stories and Acceptance Criteria](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_User_Stories_and_Acceptance_Criteria.xlsx)
+- **PDF:** [View Sprint 3 User Stories and Acceptance Criteria](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_User_Stories_and_Acceptance_Criteria.pdf)
+
 ## Application Test Cases
 
 _(Maintained as a spreadsheet; link the PDF + Excel exports. Starter cases below — the repo's
