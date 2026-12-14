@@ -450,6 +450,11 @@ automated tests already cover several of these.)_
 - **Test Cases (Sprint 2):**
   - **Excel:** [Download Test Cases Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.xlsx)
   - **PDF:** [Download Test Cases PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Application_Test_Cases.pdf)
+
+  ### Sprint 3 Application Test Cases
+
+- **Excel:** [Download Sprint 3 Test Cases Excel](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Test_Cases.xlsx)
+- **PDF:** [Download Sprint 3 Test Cases PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Test_Cases.pdf)
 ---
 
 <sub>Structure follows the CS691 wiki checklist. Content is the team's own. Keep it cumulative:
