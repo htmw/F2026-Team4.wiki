@@ -329,8 +329,7 @@ sequenceDiagram
 _(Appears from Sprint 2 on. Keep as plain text until each file exists.)_
 
 ## Final MVP Demo
-- MVP demo video (YouTube + GitHub): 🟡 _(due: Sprint 3)_
-
+- **MVP demo video:** [Watch on YouTube](https://youtu.be/FLT_mV23wEQ) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_MVP_Demo.mp4)
 ## Application Manuals
 ### Technical Paper
 
