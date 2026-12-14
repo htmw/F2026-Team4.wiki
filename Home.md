@@ -231,9 +231,7 @@ _(A recording of the planning event **before** the sprint's work - YouTube + dow
 
 - **Sprint 1 planning:** [Watch on YouTube](https://youtu.be/rKPDd_JMUxY) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Sprint1-planning.mp4)
 - **Sprint 2 planning:** [Watch on YouTube](https://youtu.be/vV4vsM2_OI4) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Planning.mp4)
-- **Sprint 3 planning:** [Watch on YouTube](https://youtu.be/k0NkvJOljgk) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Planning.mp4)
-
-- **Sprint 3 planning** (recording): 🟡
+- **Sprint 3 planning:** [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Planning.mp4)
 
 ## Retrospectives
 
