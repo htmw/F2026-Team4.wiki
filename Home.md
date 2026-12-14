@@ -239,7 +239,7 @@ _(A recording of the retro for each sprint — YouTube + downloadable.)_
 
 
 - **Sprint 0 retrospective:** [Watch on YouTube](https://youtu.be/W9WPLBnQMI0) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Sprint0-retrospective.mp4)
-- **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording (Google Drive)](https://drive.google.com/file/d/1EGEkBWrP_9MnwzemNmGB31UIknYF2AvT/view?usp=sharing)
+- **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/WanderWise_Sprint1_Retrospective.mp4)
 - **Sprint 2 retrospective:** [Watch on YouTube](https://youtu.be/aE5YVyyYIHo) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Retrospective.mp4)
 - **Sprint 3 retrospective**: 🟡
 
