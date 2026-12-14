@@ -200,7 +200,8 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 ### Sprint 3
 - Deliverable 4 presentation video — YouTube: 🟡 _(due: Sprint 3)_ · GitHub: 🟡
 - Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
-- MVP demo (YouTube + GitHub): 🟡 · MVP source code: 🟡
+- MVP demo (YouTube + GitHub): 🟡 · 
+- **MVP Source Code:** [View WanderWise source code on GitHub](https://github.com/htmw/F2026-Team4/tree/main)
 
 ## Sprint Burndown Charts and Completed Tasks
 
