@@ -179,7 +179,9 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
   
 - **Sprint 1 Presentation (PowerPoint):** [Download PPT](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pptx)
 - **Sprint 1 Presentation (PDF):** [Download PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/Sprint1_Presentation.pdf)
-- Prototype — [WanderWise Frontend](https://github.com/htmw/F2026-Team4/tree/main/web)
+- **Prototype:** [Open the live WanderWise app](https://wanderwise-web.onrender.com/)
+  - Enter a destination, travel dates, interests, and budget. Click **Generate Itinerary** to see the day-by-day plan.
+  - To explore or test the backend endpoints, open the [WanderWise API documentation](https://wanderwise-api-97zn.onrender.com/docs).
 - **Sprint 1 Demo (YouTube):** [Watch Demo](https://youtu.be/lNkzOVFbzgg)
 - **Sprint 1 Demo (GitHub):** [Download Demo](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/WanderWise_Sprint1_Demo.mp4)
 - **Sprint 1 Source Code:** [View Source Code](https://github.com/htmw/F2026-Team4)
