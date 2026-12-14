@@ -319,7 +319,7 @@ sequenceDiagram
 [View Class Diagram](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Class_Diagram%20%281%29.png)
 
 ### Use-Case Diagram
-![WanderWise UML use-case diagram](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_UML_Use_Case_Diagram.png)
+[View WanderWise Use-Case Diagram](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_UML_Use_Case_Diagram.png)
 ---
 
 # Final Artifacts
