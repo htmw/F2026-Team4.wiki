@@ -199,7 +199,7 @@ the [Diagrams](#architecture-diagrams) below; full ML details are in
 - **Sprint 2 Demo:** [Watch on YouTube](https://youtu.be/2sTqkZ90e_w) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Demo.mp4)
 ### Sprint 3
 - **Deliverable 4 presentation video:** [Watch on YouTube](https://youtu.be/7XZKI62wInE) · [Download recording (GitHub)](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Presentation.mp4)· [Download recording (GitHub)](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Presentation.mp4)
-- Slides (PowerPoint): 🟡 · Slides (PDF): 🟡
+- **Slides (PowerPoint):** [Download PowerPoint](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-Sprint3-Presentation-Final.pptx) · **Slides (PDF):** [View PDF](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Wanderwise-Sprint3-Presentation-Final.pdf)
 - **Final MVP Demo:** [Watch on YouTube](https://youtu.be/FLT_mV23wEQ) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_MVP_Demo.mp4)[Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_MVP_Demo.mp4) 
 - **MVP Source Code:** [View WanderWise source code on GitHub](https://github.com/htmw/F2026-Team4/tree/main)
 
