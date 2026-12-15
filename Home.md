@@ -251,7 +251,7 @@ _(A recording of the retro for each sprint — YouTube + downloadable.)_
 - **Sprint 0 retrospective:** [Watch on YouTube](https://youtu.be/W9WPLBnQMI0) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Sprint0-retrospective.mp4)
 - **Sprint 1 retrospective:** [Watch on YouTube](https://youtu.be/lgjurIbAln4) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-1/WanderWise_Sprint1_Retrospective.mp4)
 - **Sprint 2 retrospective:** [Watch on YouTube](https://youtu.be/aE5YVyyYIHo) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/Sprint-2/WanderWise_Sprint2_Retrospective.mp4)
-- **Sprint 3 retrospective:** [Watch on YouTube](https://youtu.be/7PrqNggR9no) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Retrospective.mp4)[Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Retrospective.mp4)
+- **Sprint 3 retrospective:** [Watch on YouTube](https://youtu.be/7PrqNggR9no) · [Download recording](https://raw.githubusercontent.com/wiki/htmw/F2026-Team4/Documents/WanderWise_Sprint3_Retrospective.mp4)
 
 ## Team Working Agreement
 
